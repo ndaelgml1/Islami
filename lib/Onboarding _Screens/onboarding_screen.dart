@@ -43,7 +43,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color(0xff202020),
+      backgroundColor: const Color(0xff202020),
       body: Column(
         children: [
           Expanded(
@@ -61,36 +61,36 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                   child: Expanded(
                     child: Column(
                       children: [
-                        Spacer(),
+                        const Spacer(),
                         Image.asset(
                           contents[index].image1,
                           height: 151.h,
                           width: 291.w,
                         ),
-                        Spacer(),
+                        const Spacer(),
                         Image.asset(
                           contents[index].image2,
                           height: 338.h,
                           width: 366.w,
                         ),
-                        Spacer(),
+                        const Spacer(),
                         Text(
                           contents[index].description,
                           textAlign: TextAlign.center,
                           style: TextStyle(
                             fontSize: 24.sp,
                             fontWeight: FontWeight.w700,
-                            color: Color(0xffE2BE7F),
+                            color: const Color(0xffE2BE7F),
                           ),
                         ),
-                        Spacer(),
+                        const Spacer(),
                         Text(
                           contents[index].additionalDescription,
                           textAlign: TextAlign.center,
                           style: TextStyle(
                             fontSize: 20.sp,
                             fontWeight: FontWeight.w700,
-                            color: Color(0xffE2BE7F),
+                            color: const Color(0xffE2BE7F),
                           ),
                         ),
                       ],
@@ -111,7 +111,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                     'Back',
                     style: TextStyle(
                       fontSize: 18.sp,
-                      color: Color(0xffE2BE7F),
+                      color: const Color(0xffE2BE7F),
                       fontWeight: FontWeight.bold,
                     ),
                   ),
@@ -135,7 +135,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                   if (currentIndex == contents.length - 1) {
                     Navigator.pushReplacement(
                       context,
-                      MaterialPageRoute(builder: (context) => HomeScreen()),
+                      MaterialPageRoute(builder: (context) => const HomeScreen()),
                     );
                   } else {
                     nextPage();
@@ -145,7 +145,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                   currentIndex == contents.length - 1 ? 'Start' : 'Next',
                   style: TextStyle(
                     fontSize: 18.sp,
-                    color: Color(0xffE2BE7F),
+                    color: const Color(0xffE2BE7F),
                     fontWeight: FontWeight.bold,
                   ),
                 ),

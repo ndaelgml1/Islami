@@ -6,7 +6,7 @@ import 'package:islami_c14/style/color_manager.dart';
 // ignore: must_be_immutable
 class RecentlyItem extends StatelessWidget {
   SuraModel suraModel;
-  RecentlyItem(this.suraModel);
+  RecentlyItem(this.suraModel, {super.key});
   @override
   Widget build(BuildContext context) {
     return Container(

@@ -9,7 +9,7 @@ import 'package:islami_c14/ui/home/tabs/quran%20tab/quran_detels_screen.dart';
 class SuraItem extends StatelessWidget {
   SuraModel suraModel;
   void Function() onPress;
-  SuraItem({required this.suraModel, required this.onPress});
+  SuraItem({super.key, required this.suraModel, required this.onPress});
 
   @override
   Widget build(BuildContext context) {

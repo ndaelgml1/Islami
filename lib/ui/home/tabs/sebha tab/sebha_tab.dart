@@ -45,7 +45,7 @@ class _SebhaTabState extends State<SebhaTab> {
   Widget build(BuildContext context) {
     return Container(
       width: double.infinity,
-      decoration: BoxDecoration(
+      decoration: const BoxDecoration(
         image: DecorationImage(
           fit: BoxFit.cover,
           image: AssetImage("assets/imeges/sebha_back.jpg"),
@@ -61,7 +61,7 @@ class _SebhaTabState extends State<SebhaTab> {
               width: 299.h,
               height: 141.w,
             ),
-            Spacer(),
+            const Spacer(),
             Text(
               "سَبِّحِ اسْمَ رَبِّكَ الأعلى ",
               textAlign: TextAlign.right,
@@ -71,7 +71,7 @@ class _SebhaTabState extends State<SebhaTab> {
                 fontSize: 36.sp,
               ),
             ),
-            Spacer(),
+            const Spacer(),
             GestureDetector(
               onTap: _rotateSebhaAndCount,
               child: SizedBox(
@@ -146,7 +146,7 @@ class _SebhaTabState extends State<SebhaTab> {
                 ),
               ),
             ),
-            Spacer(),
+            const Spacer(),
           ],
         ),
       ),

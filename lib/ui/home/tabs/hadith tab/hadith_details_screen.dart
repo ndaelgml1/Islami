@@ -22,7 +22,7 @@ class _HadethDetailsScreenState extends State<HadethDetailsScreen> {
       appBar: AppBar(
         backgroundColor: Colors.transparent,
         centerTitle: true,
-        iconTheme: IconThemeData(color: ColorManager.primary),
+        iconTheme: const IconThemeData(color: ColorManager.primary),
         title: Text(
           "Hadith ${widget.hadethModel.number}",
           style: TextStyle(

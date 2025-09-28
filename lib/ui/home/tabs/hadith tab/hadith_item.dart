@@ -41,7 +41,7 @@ class HadethItem extends StatelessWidget {
           children: [
             Expanded(
               child: Padding(
-                padding: EdgeInsets.all(6),
+                padding: const EdgeInsets.all(6),
                 child: Column(
                   children: [
                     Row(

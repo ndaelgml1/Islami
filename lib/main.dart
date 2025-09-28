@@ -16,7 +16,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ScreenUtilInit(
-      designSize: Size(500, 950),
+      designSize: const Size(500, 950),
       minTextAdapt: true,
       splitScreenMode: true,
       builder: (context, child) {
@@ -27,7 +27,7 @@ class MyApp extends StatelessWidget {
             navigationBarTheme: NavigationBarThemeData(
               labelTextStyle: MaterialStateTextStyle.resolveWith(
                 (State) =>
-                    TextStyle(color: Colors.white, fontWeight: FontWeight.w700),
+                    const TextStyle(color: Colors.white, fontWeight: FontWeight.w700),
               ),
             ),
           ),
