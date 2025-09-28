@@ -25,7 +25,7 @@ class MyApp extends StatelessWidget {
           home: const OnboardingScreen(),
           theme: ThemeData(
             navigationBarTheme: NavigationBarThemeData(
-              labelTextStyle: MaterialStateTextStyle.resolveWith(
+              labelTextStyle: WidgetStateTextStyle.resolveWith(
                 (State) =>
                     const TextStyle(color: Colors.white, fontWeight: FontWeight.w700),
               ),
